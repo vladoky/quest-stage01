@@ -1,0 +1,8 @@
+Этап 1. Древний шифр.
+
+Текст ниже зашифрован. Расшифруй — внутри вопрос и подсказка.
+Ответ на вопрос = пароль к архиву stage02.zip (репозиторий этапа 2)
+
+---- BEGIN CIPHERTEXT ----
+Juhhwlqjv, vhhnhu. Wkh kxqw ehjlqv. Wklv iluvw orfn lv rog - roghu wkdq frqwdlqhuv, roghu wkdq frpsxwhuv. Vkliw hyhub ohwwhu edfn eb wkuhh dqg wkh wuxwk zloo dsshdu. Dqvzhu wklv: lq Grfnhu, d uxqqlqj lqvwdqfh ri dq lpdjh lv fdoohg d zkdw? Wkdw zrug lv wkh sdvvzrug wr wkh dufklyh lq wkh vwdjh02 uhsrvlwrub. Rqh zrug, orzhufdvh.
+---- END CIPHERTEXT ----
